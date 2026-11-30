@@ -7,6 +7,6 @@ Ce format n’est **pas une obligation**, mais il offre les **avantages** suivan
 Petit mémo Markdown [ici](https://www.markdownlang.com/fr/cheatsheet/gregoire/gregoire)
 
 =======
-Ce format n’est **pas une obligation**, mais il offre les **avantages** suivants : - *Open-source et gratuit*- *Simple à écrire* : quelques caractères suffisent pour mettre en forme le texte.- *Lisible en texte brut* : le contenu reste compréhensible sans logiciel spécialisé.- *Polyvalent* : pratique pour- les notes,- les articles,- les rapports et- la documentation.- *Compatible* avec de nombreux éditeurs de texte et utilisable sur différentes plateformes.- *Facile à convertir* : peut être exporté en HTML, PDF, Word
+Ce format n’est **pas une obligation**, mais il offre les **avantages** suivants : - *Open-source et gratuit*- *Simple à écrire* : quelques caractères suffisent pour mettre en forme le texte.- *Lisible en texte brut* : le contenu reste compréhensible sans logiciel spécialisé.- *Polyvalent* : pratique pour- les notes,- les articles,- les rapports et- la documentation.- *Compatible* avec de nombreux éditeurs de texte et utilisable sur différentes plateformes.- *Facile à convertir* : peut être exporté en HTML,
 Petit mémo Markdown [ici](https://www.markdownlang.com/fr/cheatsheet/
 >>>>>>> bcaa0f09c81ca003a624b0f37796a1fc8c8a51cc
